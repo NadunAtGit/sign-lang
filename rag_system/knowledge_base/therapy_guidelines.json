@@ -1,0 +1,241 @@
+{
+  "guidelines": [
+    {
+      "id": "gl_001",
+      "title": "Sequential Learning Progression",
+      "description": "Sign language should be taught in a developmentally appropriate sequence, starting with concrete concepts before abstract ones.",
+      "principles": [
+        "Start with highly visual, iconic signs (e.g., 'eat', 'drink', 'sleep')",
+        "Progress from one-handed to two-handed signs",
+        "Introduce static signs before dynamic movements",
+        "Build vocabulary in familiar context (family, food, toys)",
+        "Use repetition and consistency across contexts"
+      ],
+      "applicable_ages": [5, 12],
+      "disability_types": ["hearing_impairment", "speech_delay", "autism", "cerebral_palsy"],
+      "evidence_base": "Based on motor development stages and cognitive load theory"
+    },
+    {
+      "id": "gl_002",
+      "title": "Multisensory Integration",
+      "description": "Combine visual, kinesthetic, and tactile feedback for optimal learning",
+      "principles": [
+        "Show video demonstrations from multiple angles",
+        "Provide physical hand-over-hand guidance when needed",
+        "Use mirror practice for self-monitoring",
+        "Incorporate real objects when teaching signs",
+        "Add auditory cues (spoken words, sound effects) for context"
+      ],
+      "applicable_ages": [4, 15],
+      "disability_types": ["all"],
+      "evidence_base": "Multisensory learning enhances memory encoding and retrieval"
+    },
+    {
+      "id": "gl_003",
+      "title": "Errorless Learning Approach",
+      "description": "Structure learning to minimize errors, especially for children with cognitive delays",
+      "principles": [
+        "Break complex signs into smaller steps",
+        "Provide immediate corrective feedback",
+        "Use graduated prompting (full assist → partial → independent)",
+        "Celebrate approximations and effort",
+        "Increase difficulty gradually based on success rate (80%+ accuracy)"
+      ],
+      "applicable_ages": [5, 12],
+      "disability_types": ["intellectual_disability", "autism", "cerebral_palsy"],
+      "evidence_base": "Reduces frustration and builds confidence through success-based learning"
+    },
+    {
+      "id": "gl_004",
+      "title": "Functional Communication Priority",
+      "description": "Prioritize signs that enable immediate, meaningful communication",
+      "principles": [
+        "Teach 'core vocabulary' first (want, help, more, stop, yes, no)",
+        "Focus on child's daily routines and interests",
+        "Enable requesting and choice-making early",
+        "Delay abstract concepts until foundations are solid",
+        "Ensure signs are immediately useful in child's environment"
+      ],
+      "applicable_ages": [3, 10],
+      "disability_types": ["all"],
+      "evidence_base": "Functional communication increases motivation and generalization"
+    },
+    {
+      "id": "gl_005",
+      "title": "Motor Planning Accommodations",
+      "description": "Adapt instruction for children with motor planning difficulties",
+      "principles": [
+        "Simplify hand shapes if standard form is too difficult",
+        "Allow approximations that maintain sign recognition",
+        "Use consistent movement patterns across similar signs",
+        "Provide extra practice time for motor memory",
+        "Consider one-handed alternatives for two-handed signs"
+      ],
+      "applicable_ages": [5, 15],
+      "disability_types": ["cerebral_palsy", "dyspraxia", "muscular_dystrophy"],
+      "evidence_base": "Accommodations enable participation without compromising communication"
+    },
+    {
+      "id": "gl_006",
+      "title": "Attention and Engagement Strategies",
+      "description": "Maintain engagement for children with attention challenges",
+      "principles": [
+        "Keep sessions short (10-15 minutes initially)",
+        "Use high-interest topics and motivating materials",
+        "Vary activities (imitation, games, functional use)",
+        "Provide frequent positive reinforcement",
+        "Build in movement breaks",
+        "Use visual supports and schedules"
+      ],
+      "applicable_ages": [4, 12],
+      "disability_types": ["adhd", "autism", "intellectual_disability"],
+      "evidence_base": "Optimal attention windows vary by age and diagnosis"
+    },
+    {
+      "id": "gl_007",
+      "title": "Generalization and Maintenance",
+      "description": "Ensure signs are used across contexts and retained over time",
+      "principles": [
+        "Practice signs in multiple settings (home, school, community)",
+        "Use natural reinforcement (child signs 'cookie', gets cookie)",
+        "Review previously learned signs regularly",
+        "Teach family members and caregivers",
+        "Create opportunities for spontaneous communication",
+        "Space practice sessions for long-term retention"
+      ],
+      "applicable_ages": [3, 15],
+      "disability_types": ["all"],
+      "evidence_base": "Distributed practice and contextual variety enhance retention"
+    },
+    {
+      "id": "gl_008",
+      "title": "Data-Driven Instruction",
+      "description": "Use assessment data to guide teaching decisions",
+      "principles": [
+        "Track accuracy, speed, and independence for each sign",
+        "Identify error patterns and adjust instruction",
+        "Monitor rate of new sign acquisition",
+        "Adjust difficulty based on success rates",
+        "Celebrate progress with visual charts/graphs",
+        "Involve family in progress monitoring"
+      ],
+      "applicable_ages": [5, 15],
+      "disability_types": ["all"],
+      "evidence_base": "Precision teaching and data-based decision making improve outcomes"
+    }
+  ],
+
+  "developmental_considerations": {
+    "early_childhood": {
+      "age_range": [3, 6],
+      "characteristics": [
+        "Concrete thinking predominates",
+        "Fine motor skills developing",
+        "Short attention spans (5-10 minutes)",
+        "Learn through play and repetition"
+      ],
+      "recommended_signs": ["family", "food", "toys", "basic_needs", "animals"],
+      "teaching_strategies": [
+        "Use songs and games",
+        "Incorporate favorite toys/characters",
+        "Keep sessions very short and fun",
+        "Use exaggerated, clear demonstrations"
+      ]
+    },
+    "middle_childhood": {
+      "age_range": [7, 11],
+      "characteristics": [
+        "More abstract thinking emerging",
+        "Better motor control and coordination",
+        "Longer attention spans (15-20 minutes)",
+        "Interest in social communication"
+      ],
+      "recommended_signs": ["emotions", "school_vocabulary", "social_phrases", "descriptions"],
+      "teaching_strategies": [
+        "Use peer modeling when possible",
+        "Incorporate storytelling",
+        "Teach signs for self-expression",
+        "Connect to academic content"
+      ]
+    },
+    "early_adolescence": {
+      "age_range": [12, 15],
+      "characteristics": [
+        "Abstract thinking well-developed",
+        "Refined motor skills",
+        "Sustained attention (20-30 minutes)",
+        "Value independence and self-expression"
+      ],
+      "recommended_signs": ["abstract_concepts", "complex_emotions", "conversational_phrases"],
+      "teaching_strategies": [
+        "Focus on functional independence",
+        "Teach signs for self-advocacy",
+        "Use technology and video modeling",
+        "Respect growing autonomy"
+      ]
+    }
+  },
+
+  "disability_specific_adaptations": {
+    "autism": {
+      "key_considerations": [
+        "May have difficulty with eye contact and facial expressions",
+        "Often learn better with visual supports",
+        "May need extra time for motor imitation",
+        "Can have intense focused interests"
+      ],
+      "adaptations": [
+        "Don't require eye contact; allow child to look at hands",
+        "Use visual schedules and choice boards",
+        "Incorporate special interests into sign vocabulary",
+        "Provide predictable routines",
+        "Allow for sensory breaks"
+      ]
+    },
+    "cerebral_palsy": {
+      "key_considerations": [
+        "Motor control varies widely by type and severity",
+        "Muscle tone affects hand shape formation",
+        "May have difficulty with bilateral coordination",
+        "Cognitive abilities often intact"
+      ],
+      "adaptations": [
+        "Accept modified hand shapes if recognizable",
+        "Use larger movements if fine motor is challenging",
+        "Consider one-handed alternatives",
+        "Allow extra time for motor execution",
+        "Use adaptive devices if needed"
+      ]
+    },
+    "hearing_impairment": {
+      "key_considerations": [
+        "Primary communication mode may become ASL",
+        "Visual attention and memory often strengths",
+        "May learn signs more quickly than typical peers",
+        "Need exposure to deaf culture and community"
+      ],
+      "adaptations": [
+        "Emphasize grammatically correct ASL structure",
+        "Teach facial expressions as grammatical markers",
+        "Provide deaf role models and mentors",
+        "Focus on fluency and naturalness",
+        "Ensure family learns signs too"
+      ]
+    },
+    "intellectual_disability": {
+      "key_considerations": [
+        "Cognitive processing may be slower",
+        "Need more repetition for mastery",
+        "Concrete concepts easier than abstract",
+        "Wide variation in abilities"
+      ],
+      "adaptations": [
+        "Use task analysis and small steps",
+        "Provide many repetitions and practice opportunities",
+        "Use errorless learning techniques",
+        "Keep language simple and concrete",
+        "Ensure mastery before moving on"
+      ]
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "milestones_by_age": {
+    "3-4_years": {
+      "age_range": [3, 4],
+      "cognitive_development": {
+        "characteristics": [
+          "Concrete thinking predominates",
+          "Limited attention span (5-10 minutes)",
+          "Learns through repetition and play",
+          "Difficulty with abstract concepts",
+          "Beginning to understand cause and effect"
+        ],
+        "sign_language_expectations": {
+          "vocabulary_size": "10-30 signs",
+          "sign_complexity": "Simple, iconic signs only",
+          "retention": "Requires frequent review",
+          "generalization": "Limited to familiar contexts"
+        }
+      },
+      "motor_development": {
+        "fine_motor": [
+          "Developing hand-eye coordination",
+          "Can make simple hand shapes (fist, open hand)",
+          "Difficulty with precise finger movements",
+          "Two-handed coordination emerging"
+        ],
+        "gross_motor": [
+          "Full arm movements easier than fine movements",
+          "Can point and gesture naturally",
+          "May struggle with hand orientation"
+        ],
+        "recommended_signs": [
+          "Highly iconic (eat, drink, sleep)",
+          "One-handed preferred",
+          "Large, simple movements",
+          "Related to immediate needs and wants"
+        ]
+      },
+      "social_emotional": {
+        "characteristics": [
+          "Seeks adult approval",
+          "Short frustration tolerance",
+          "Motivated by praise and rewards",
+          "Plays alongside others (parallel play)"
+        ],
+        "teaching_strategies": [
+          "Use lots of positive reinforcement",
+          "Keep sessions very short (5-8 minutes)",
+          "Incorporate favorite toys and activities",
+          "Celebrate every attempt"
+        ]
+      }
+    },
+
+    "5-6_years": {
+      "age_range": [5, 6],
+      "cognitive_development": {
+        "characteristics": [
+          "Concrete thinking still dominant",
+          "Attention span improving (10-15 minutes)",
+          "Can follow 2-3 step instructions",
+          "Beginning letter and number recognition",
+          "Enjoys learning through games"
+        ],
+        "sign_language_expectations": {
+          "vocabulary_size": "30-75 signs",
+          "sign_complexity": "Can handle some two-handed signs",
+          "retention": "Better with consistent practice",
+          "generalization": "Beginning to use signs across contexts"
+        }
+      },
+      "motor_development": {
+        "fine_motor": [
+          "Improved finger control",
+          "Can form more complex hand shapes",
+          "Two-handed coordination developing well",
+          "Beginning to control movement speed"
+        ],
+        "gross_motor": [
+          "Good body awareness",
+          "Can control movement range",
+          "Spatial concepts developing"
+        ],
+        "recommended_signs": [
+          "Alphabet letters for name spelling",
+          "Numbers 1-10",
+          "Family members and friends",
+          "Common classroom vocabulary",
+          "Basic emotions"
+        ]
+      },
+      "social_emotional": {
+        "characteristics": [
+          "Wants to please adults",
+          "Developing peer relationships",
+          "Can handle gentle corrections",
+          "Pride in accomplishments"
+        ],
+        "teaching_strategies": [
+          "Use peer models when available",
+          "Incorporate into games and stories",
+          "Connect to school activities",
+          "Use visual schedules"
+        ]
+      }
+    },
+
+    "7-8_years": {
+      "age_range": [7, 8],
+      "cognitive_development": {
+        "characteristics": [
+          "Logical thinking emerging",
+          "Attention span 15-20 minutes",
+          "Can understand rules and sequences",
+          "Reading and writing developing",
+          "Can learn from observation"
+        ],
+        "sign_language_expectations": {
+          "vocabulary_size": "75-150 signs",
+          "sign_complexity": "Can learn compound signs",
+          "retention": "Good with meaningful practice",
+          "generalization": "Uses signs appropriately in context"
+        }
+      },
+      "motor_development": {
+        "fine_motor": [
+          "Good finger dexterity",
+          "Can control hand shapes precisely",
+          "Smooth transitions between signs",
+          "Can adjust speed and size appropriately"
+        ],
+        "gross_motor": [
+          "Excellent body control",
+          "Can sign while moving",
+          "Good spatial awareness"
+        ],
+        "recommended_signs": [
+          "Complete alphabet",
+          "Numbers 1-20",
+          "School subjects",
+          "Action verbs",
+          "Descriptive adjectives",
+          "Question words"
+        ]
+      },
+      "social_emotional": {
+        "characteristics": [
+          "Seeks peer acceptance",
+          "Developing empathy",
+          "Can work independently",
+          "Motivated by goals and achievements"
+        ],
+        "teaching_strategies": [
+          "Set achievable goals",
+          "Use achievement charts",
+          "Encourage peer teaching",
+          "Connect to literacy activities"
+        ]
+      }
+    },
+
+    "9-10_years": {
+      "age_range": [9, 10],
+      "cognitive_development": {
+        "characteristics": [
+          "Abstract thinking developing",
+          "Attention span 20-30 minutes",
+          "Can understand complex rules",
+          "Strong literacy skills",
+          "Can plan and organize"
+        ],
+        "sign_language_expectations": {
+          "vocabulary_size": "150-300+ signs",
+          "sign_complexity": "Can learn multi-part signs and classifiers",
+          "retention": "Excellent with regular use",
+          "generalization": "Uses signs fluently in conversation"
+        }
+      },
+      "motor_development": {
+        "fine_motor": [
+          "Highly refined finger control",
+          "Can produce subtle distinctions",
+          "Fast, smooth signing",
+          "Good muscle memory"
+        ],
+        "gross_motor": [
+          "Full body integration",
+          "Can use space creatively",
+          "Expressive movement"
+        ],
+        "recommended_signs": [
+          "Abstract concepts (time, emotions, thoughts)",
+          "Academic vocabulary",
+          "Conversational phrases",
+          "Classifiers for description",
+          "Idioms and expressions"
+        ]
+      },
+      "social_emotional": {
+        "characteristics": [
+          "Strong peer focus",
+          "Developing identity",
+          "Can self-evaluate",
+          "Motivated by mastery"
+        ],
+        "teaching_strategies": [
+          "Emphasize communication goals",
+          "Use real conversational practice",
+          "Encourage creative expression",
+          "Connect to personal interests"
+        ]
+      }
+    },
+
+    "11-12_years": {
+      "age_range": [11, 12],
+      "cognitive_development": {
+        "characteristics": [
+          "Abstract thinking well-developed",
+          "Sustained attention 30+ minutes",
+          "Can think hypothetically",
+          "Metacognitive skills emerging",
+          "Can learn independently"
+        ],
+        "sign_language_expectations": {
+          "vocabulary_size": "300-500+ signs",
+          "sign_complexity": "Can learn advanced grammar and syntax",
+          "retention": "Long-term retention with use",
+          "generalization": "Natural, fluent communication"
+        }
+      },
+      "motor_development": {
+        "fine_motor": [
+          "Adult-level control",
+          "Can produce all sign distinctions",
+          "Fluid, natural movement",
+          "Personal signing style developing"
+        ],
+        "gross_motor": [
+          "Full mastery",
+          "Can sign expressively",
+          "Uses space effectively"
+        ],
+        "recommended_signs": [
+          "Complex abstract concepts",
+          "Specialized vocabulary (hobbies, interests)",
+          "Advanced grammar structures",
+          "Cultural signs and variations",
+          "Slang and youth language"
+        ]
+      },
+      "social_emotional": {
+        "characteristics": [
+          "Identity formation",
+          "Peer group very important",
+          "Wants independence",
+          "Can handle responsibility"
+        ],
+        "teaching_strategies": [
+          "Focus on authentic communication",
+          "Respect autonomy",
+          "Connect to social/cultural community",
+          "Emphasize practical life skills"
+        ]
+      }
+    }
+  },
+
+  "disability_specific_milestones": {
+    "hearing_impairment": {
+      "considerations": [
+        "Sign language may be primary communication mode",
+        "Often ahead of typical milestones in signing",
+        "Visual attention and memory are strengths",
+        "May learn faster than hearing peers",
+        "Need exposure to deaf culture and community"
+      ],
+      "modified_expectations": {
+        "vocabulary": "Typically larger vocabulary than age peers",
+        "complexity": "Can handle more complex signs earlier",
+        "fluency": "May achieve native-like fluency"
+      }
+    },
+
+    "autism": {
+      "considerations": [
+        "Highly variable abilities across individuals",
+        "May excel at visual learning",
+        "Possible delays in social communication use",
+        "May prefer routine and predictability",
+        "Special interests can be leveraged"
+      ],
+      "modified_expectations": {
+        "vocabulary": "May have large vocabulary but limited functional use",
+        "complexity": "Motor execution often good, pragmatics challenging",
+        "fluency": "May need extra support for conversational use"
+      }
+    },
+
+    "cerebral_palsy": {
+      "considerations": [
+        "Motor abilities highly variable",
+        "Cognitive abilities often intact",
+        "May need modified signs",
+        "Fatigue can be a factor",
+        "Adaptive equipment may help"
+      ],
+      "modified_expectations": {
+        "vocabulary": "Cognitive level appropriate, motor execution adapted",
+        "complexity": "May need simplified motor forms",
+        "fluency": "Rate may be slower due to motor challenges"
+      }
+    },
+
+    "intellectual_disability": {
+      "considerations": [
+        "Slower rate of learning expected",
+        "Need more repetition",
+        "Concrete concepts easier than abstract",
+        "Functional communication priority",
+        "Lifelong skill building"
+      ],
+      "modified_expectations": {
+        "vocabulary": "Smaller vocabulary, focused on functional needs",
+        "complexity": "Stick to simpler signs longer",
+        "fluency": "Mastery takes longer but is achievable"
+      }
+    }
+  },
+
+  "readiness_indicators": {
+    "ready_for_next_level": [
+      "Mastery of 80%+ of current level signs",
+      "Consistent accuracy across multiple sessions",
+      "Beginning to combine signs spontaneously",
+      "Requesting more challenging material",
+      "Showing confidence and enthusiasm"
+    ],
+
+    "needs_more_time": [
+      "Accuracy below 70% on current level",
+      "Inconsistent performance session to session",
+      "Signs of frustration or avoidance",
+      "Requires frequent prompting",
+      "Not generalizing to new contexts"
+    ],
+
+    "regression_signs": [
+      "Sudden drop in accuracy",
+      "Increased errors on previously mastered signs",
+      "Emotional distress or behavioral changes",
+      "Physical pain or discomfort",
+      "Changes in home/school environment"
+    ]
+  },
+
+  "progression_guidelines": {
+    "typical_progression": [
+      "Start with iconic, high-frequency signs",
+      "Add family members and daily routines",
+      "Introduce emotions and descriptive words",
+      "Expand to alphabet and numbers",
+      "Add academic and social vocabulary",
+      "Introduce abstract concepts gradually",
+      "Develop conversational fluency"
+    ],
+
+    "pacing": {
+      "fast_learner": "New signs every 1-2 days once pattern established",
+      "typical_learner": "New signs every 3-5 days with review",
+      "slow_learner": "New signs weekly, with extensive review"
+    },
+
+    "review_schedule": {
+      "new_signs": "Daily practice for first week",
+      "emerging_signs": "Practice 3-4 times per week",
+      "mastered_signs": "Weekly review to maintain",
+      "struggling_signs": "Daily practice with modifications"
+    }
+  }
+}

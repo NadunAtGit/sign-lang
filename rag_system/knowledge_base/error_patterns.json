@@ -1,0 +1,74 @@
+{
+  "common_errors": {
+    "handshape_errors": [
+      {
+        "error_id": "error_handshape_1",
+        "description": "Incorrect finger positioning or incomplete closure.",
+        "example": "The child forms a flat hand instead of a curved 'C' hand.",
+        "correction_strategy": "Model the correct handshape slowly. Encourage the learner to look at their hand and compare it with the therapist’s hand. Practice with mirror feedback."
+      },
+      {
+        "error_id": "error_handshape_2",
+        "description": "Unstable or inconsistent hand formation between repetitions.",
+        "example": "One attempt uses an 'A' handshape, another uses an 'S' handshape.",
+        "correction_strategy": "Use tactile prompts or hold the learner’s hand gently to guide consistent formation. Reinforce stability through repetition with visual cues."
+      }
+    ],
+    "movement_errors": [
+      {
+        "error_id": "error_movement_1",
+        "description": "Movement direction reversed or incomplete.",
+        "example": "Moves hand toward self instead of outward for 'help'.",
+        "correction_strategy": "Demonstrate movement direction clearly. Use arrows or motion lines on flashcards. Pair with verbal cues like 'away from me'."
+      },
+      {
+        "error_id": "error_movement_2",
+        "description": "Movement is too large, fast, or lacks control.",
+        "example": "The child exaggerates the sign with wide sweeping motions.",
+        "correction_strategy": "Model the correct size and speed of movement. Encourage slow, deliberate signing. Use a ‘small and steady’ cue."
+      }
+    ],
+    "location_errors": [
+      {
+        "error_id": "error_location_1",
+        "description": "Sign made at an incorrect body location.",
+        "example": "The sign for 'mother' is made at the chin instead of the forehead.",
+        "correction_strategy": "Provide body-part cues (e.g., 'forehead for mother, chin for father'). Practice location contrasts to reinforce placement."
+      },
+      {
+        "error_id": "error_location_2",
+        "description": "Inconsistent signing space use across attempts.",
+        "example": "Signs drift too far to the side or too high.",
+        "correction_strategy": "Mark signing space boundaries using visual markers or a mirror. Reinforce consistent spatial reference."
+      }
+    ],
+    "orientation_errors": [
+      {
+        "error_id": "error_orientation_1",
+        "description": "Palm orientation facing wrong direction.",
+        "example": "Palm faces inward instead of outward for 'thank you'.",
+        "correction_strategy": "Demonstrate with slow motion and highlight palm direction. Say 'palm out' as a cue during practice."
+      },
+      {
+        "error_id": "error_orientation_2",
+        "description": "Frequent switching between palm up/down orientations.",
+        "example": "Alternates between palm up and down during same sign.",
+        "correction_strategy": "Use contrast drills—practice both orientations to heighten awareness, then emphasize correct one."
+      }
+    ],
+    "nonmanual_marker_errors": [
+      {
+        "error_id": "error_nonmanual_1",
+        "description": "Lack of facial expression for meaning.",
+        "example": "Signs question word but without raised eyebrows.",
+        "correction_strategy": "Use exaggerated model of facial expression. Encourage learner to ‘show emotion’ while signing. Practice in mirror."
+      },
+      {
+        "error_id": "error_nonmanual_2",
+        "description": "Mouth movement or gaze inconsistent with meaning.",
+        "example": "Looks away during sign for ‘you’ or ‘me’.",
+        "correction_strategy": "Encourage maintaining eye contact. Use games like 'look and sign' to build coordination between gaze and sign."
+      }
+    ]
+  }
+}

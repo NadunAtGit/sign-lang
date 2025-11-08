@@ -1,0 +1,222 @@
+{
+  "sequences": [
+    {
+      "sequence_id": "seq_001",
+      "name": "Essential Communication Basics",
+      "description": "Core vocabulary for immediate functional communication",
+      "target_ages": [3, 8],
+      "difficulty_range": [1, 2],
+      "total_signs": 15,
+      "estimated_weeks": 4,
+      "signs": [
+        {"order": 1, "sign": "more", "rationale": "High frequency need, simple repetitive movement"},
+        {"order": 2, "sign": "help", "rationale": "Critical for requesting assistance"},
+        {"order": 3, "sign": "stop", "rationale": "Important for safety and boundaries"},
+        {"order": 4, "sign": "want", "rationale": "Enables requesting, similar movement to 'more'"},
+        {"order": 5, "sign": "yes", "rationale": "Affirming communication, simple head nod"},
+        {"order": 6, "sign": "no", "rationale": "Pairs with 'yes', head shake movement"},
+        {"order": 7, "sign": "eat", "rationale": "Daily routine, iconic gesture"},
+        {"order": 8, "sign": "drink", "rationale": "Pairs with 'eat', similar context"},
+        {"order": 9, "sign": "finished", "rationale": "Completes action sequence"},
+        {"order": 10, "sign": "please", "rationale": "Social politeness, circular motion"},
+        {"order": 11, "sign": "thank_you", "rationale": "Pairs with 'please', similar form"},
+        {"order": 12, "sign": "mom", "rationale": "Important person, simple one-handed"},
+        {"order": 13, "sign": "dad", "rationale": "Pairs with 'mom', similar location"},
+        {"order": 14, "sign": "play", "rationale": "Motivating activity sign"},
+        {"order": 15, "sign": "sleep", "rationale": "Daily routine, iconic"}
+      ],
+      "teaching_tips": [
+        "Use natural consequences (child signs 'more', gets more)",
+        "Practice during daily routines for immediate reinforcement",
+        "Ensure 80%+ accuracy before moving to next sign",
+        "Review previous signs at start of each session"
+      ]
+    },
+    {
+      "sequence_id": "seq_002",
+      "name": "Alphabet Foundation",
+      "description": "Fingerspelling alphabet for literacy connection",
+      "target_ages": [6, 12],
+      "difficulty_range": [2, 3],
+      "total_signs": 26,
+      "estimated_weeks": 8,
+      "signs": [
+        {"order": 1, "sign": "A", "rationale": "Closed fist, simple hand shape"},
+        {"order": 2, "sign": "B", "rationale": "Flat hand, contrasts with A"},
+        {"order": 3, "sign": "C", "rationale": "Curved shape, letter form"},
+        {"order": 4, "sign": "D", "rationale": "Index up, thumb to fingers"},
+        {"order": 5, "sign": "E", "rationale": "Curved fingers down"},
+        "Continue with rest of alphabet in groups of 3-4"
+      ],
+      "teaching_tips": [
+        "Teach in small groups (3-4 letters at a time)",
+        "Focus on distinct hand shapes first (A, B, C, O)",
+        "Save similar shapes for later (M, N; E, O)",
+        "Practice spelling child's name early",
+        "Use alphabet songs and games"
+      ]
+    },
+    {
+      "sequence_id": "seq_003",
+      "name": "Numbers and Counting",
+      "description": "Number signs 0-20 for math foundation",
+      "target_ages": [5, 10],
+      "difficulty_range": [1, 3],
+      "total_signs": 21,
+      "estimated_weeks": 5,
+      "signs": [
+        {"order": 1, "sign": "1", "rationale": "Index finger, simple and familiar"},
+        {"order": 2, "sign": "2", "rationale": "Two fingers, builds on 1"},
+        {"order": 3, "sign": "3", "rationale": "Three fingers, sequential"},
+        {"order": 4, "sign": "4", "rationale": "Four fingers, adds thumb"},
+        {"order": 5, "sign": "5", "rationale": "Open hand, iconic"},
+        {"order": 6, "sign": "0", "rationale": "Circle shape, distinct from 1-5"},
+        "Continue 6-10, then teens"
+      ],
+      "teaching_tips": [
+        "Use counting games and real objects",
+        "Practice 1-5 until solid before 6-10",
+        "Show relationship to finger counting",
+        "Incorporate into daily activities (counting snacks, toys)"
+      ]
+    },
+    {
+      "sequence_id": "seq_004",
+      "name": "Family and People",
+      "description": "Signs for important people in child's life",
+      "target_ages": [3, 10],
+      "difficulty_range": [1, 2],
+      "total_signs": 12,
+      "estimated_weeks": 3,
+      "signs": [
+        {"order": 1, "sign": "mom", "rationale": "Most important person, chin location"},
+        {"order": 2, "sign": "dad", "rationale": "Pairs with mom, forehead location"},
+        {"order": 3, "sign": "baby", "rationale": "Rocking motion, iconic"},
+        {"order": 4, "sign": "brother", "rationale": "Combines 'boy' + 'same'"},
+        {"order": 5, "sign": "sister", "rationale": "Combines 'girl' + 'same'"},
+        {"order": 6, "sign": "grandma", "rationale": "Two-movement 'mom'"},
+        {"order": 7, "sign": "grandpa", "rationale": "Two-movement 'dad'"},
+        {"order": 8, "sign": "friend", "rationale": "Interlocking fingers, social concept"},
+        {"order": 9, "sign": "teacher", "rationale": "Combines 'teach' + 'person'"},
+        {"order": 10, "sign": "boy", "rationale": "Hat brim motion"},
+        {"order": 11, "sign": "girl", "rationale": "Jawline motion"},
+        {"order": 12, "sign": "person", "rationale": "P hands down sides"}
+      ],
+      "teaching_tips": [
+        "Use family photos during practice",
+        "Have family members learn signs too",
+        "Practice with actual people when possible"
+      ]
+    },
+    {
+      "sequence_id": "seq_005",
+      "name": "Emotions and Feelings",
+      "description": "Emotional vocabulary for self-expression",
+      "target_ages": [5, 12],
+      "difficulty_range": [2, 3],
+      "total_signs": 10,
+      "estimated_weeks": 3,
+      "signs": [
+        {"order": 1, "sign": "happy", "rationale": "Upward motion, iconic facial expression"},
+        {"order": 2, "sign": "sad", "rationale": "Downward motion, contrasts with happy"},
+        {"order": 3, "sign": "angry", "rationale": "Claw motion from face, strong gesture"},
+        {"order": 4, "sign": "scared", "rationale": "Hands move from chest, protective motion"},
+        {"order": 5, "sign": "excited", "rationale": "Alternating hands, energetic motion"},
+        {"order": 6, "sign": "tired", "rationale": "Shoulders drop, body sag"},
+        {"order": 7, "sign": "hurt", "rationale": "Index fingers twist, location varies"},
+        {"order": 8, "sign": "love", "rationale": "Arms cross chest, universal gesture"},
+        {"order": 9, "sign": "surprise", "rationale": "Hands open near face"},
+        {"order": 10, "sign": "confused", "rationale": "Curved hand rotates near head"}
+      ],
+      "teaching_tips": [
+        "Use facial expressions to match signs",
+        "Discuss emotions in context (story time, after activities)",
+        "Help child identify and label their own emotions",
+        "Role-play different emotional scenarios"
+      ]
+    },
+    {
+      "sequence_id": "seq_006",
+      "name": "Daily Activities",
+      "description": "Action words for routine activities",
+      "target_ages": [4, 10],
+      "difficulty_range": [2, 3],
+      "total_signs": 15,
+      "estimated_weeks": 4,
+      "signs": [
+        {"order": 1, "sign": "eat", "rationale": "Hand to mouth, highly iconic"},
+        {"order": 2, "sign": "drink", "rationale": "Cup to mouth motion"},
+        {"order": 3, "sign": "sleep", "rationale": "Hand to cheek, universal gesture"},
+        {"order": 4, "sign": "wake_up", "rationale": "Eyes open, fingers spread"},
+        {"order": 5, "sign": "play", "rationale": "Y hands shake, fun motion"},
+        {"order": 6, "sign": "work", "rationale": "Fist taps wrist, serious motion"},
+        {"order": 7, "sign": "clean", "rationale": "Wipe motion"},
+        {"order": 8, "sign": "wash", "rationale": "Hands scrub together"},
+        {"order": 9, "sign": "brush_teeth", "rationale": "Index finger brushes teeth"},
+        {"order": 10, "sign": "bath", "rationale": "Hands scrub body"},
+        {"order": 11, "sign": "go", "rationale": "Index fingers move away"},
+        {"order": 12, "sign": "come", "rationale": "Index fingers move toward"},
+        {"order": 13, "sign": "sit", "rationale": "Two fingers on flat hand"},
+        {"order": 14, "sign": "stand", "rationale": "Two fingers stand on palm"},
+        {"order": 15, "sign": "walk", "rationale": "Palms alternate forward"}
+      ],
+      "teaching_tips": [
+        "Practice during actual activities",
+        "Create visual schedules with signs",
+        "Use signs to transition between activities"
+      ]
+    }
+  ],
+
+  "progression_guidelines": {
+    "mastery_criteria": {
+      "accuracy_threshold": 0.80,
+      "consistency_trials": 3,
+      "generalization_contexts": 2
+    },
+    "difficulty_progression": {
+      "level_1": {
+        "characteristics": "One-handed, static, iconic gestures",
+        "examples": ["more", "eat", "drink", "sleep"],
+        "prerequisites": "None"
+      },
+      "level_2": {
+        "characteristics": "One or two hands, simple movements, concrete concepts",
+        "examples": ["help", "please", "mom", "dad"],
+        "prerequisites": "5+ level 1 signs mastered"
+      },
+      "level_3": {
+        "characteristics": "Two hands, coordinated movements, some abstract concepts",
+        "examples": ["friend", "think", "know", "understand"],
+        "prerequisites": "10+ level 2 signs mastered"
+      },
+      "level_4": {
+        "characteristics": "Complex movements, subtle hand shapes, abstract concepts",
+        "examples": ["responsibility", "democracy", "philosophy"],
+        "prerequisites": "15+ level 3 signs mastered"
+      },
+      "level_5": {
+        "characteristics": "Compound signs, classifiers, highly abstract",
+        "examples": ["government", "relationship", "perspective"],
+        "prerequisites": "20+ level 4 signs mastered"
+      }
+    },
+    "pacing_recommendations": {
+      "fast_learner": {
+        "signs_per_week": "3-5",
+        "session_frequency": "Daily",
+        "session_duration": "15-20 minutes"
+      },
+      "typical_learner": {
+        "signs_per_week": "2-3",
+        "session_frequency": "4-5 times/week",
+        "session_duration": "10-15 minutes"
+      },
+      "slow_learner": {
+        "signs_per_week": "1-2",
+        "session_frequency": "Daily with shorter sessions",
+        "session_duration": "5-10 minutes"
+      }
+    }
+  }
+}
