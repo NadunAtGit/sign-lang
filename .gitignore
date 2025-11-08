@@ -1,0 +1,4 @@
+# .gitignore
+.env
+backend/.env
+rag_system/recommendation/.env
